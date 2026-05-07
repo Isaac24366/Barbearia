@@ -1,0 +1,92 @@
+:root {
+    --primary: #d4af37; /* Dourado */
+    --bg: #121212;
+    --card-bg: #1e1e1e;
+    --text: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    padding: 1.5rem 10%;
+    position: fixed;
+    width: 100%;
+    background: rgba(18, 18, 18, 0.95);
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo { font-weight: bold; font-size: 1.5rem; letter-spacing: 2px; }
+.logo span { color: var(--primary); }
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 2rem; }
+nav ul li a { text-decoration: none; color: white; transition: 0.3s; }
+nav ul li a:hover { color: var(--primary); }
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: black;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 2rem;
+    transition: transform 0.3s;
+}
+.btn:hover { transform: scale(1.05); }
+
+/* Services */
+.services { padding: 5rem 10%; text-align: center; }
+.services h2 { margin-bottom: 3rem; font-size: 2.5rem; }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 10px;
+    border-bottom: 4px solid transparent;
+    transition: 0.3s;
+}
+
+.card:hover { border-color: var(--primary); transform: translateY(-10px); }
+.card i { color: var(--primary); margin-bottom: 1rem; }
+.card span { display: block; margin-top: 1rem; font-weight: bold; color: var(--primary); }
